@@ -1,0 +1,15 @@
+{
+  "name": "TrustHub - Find. Trust. Hire.",
+  "short_name": "TrustHub",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#0A0A0A",
+  "icons": [
+    {
+      "src": "IMG-20261219-WA5257.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
